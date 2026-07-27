@@ -1,0 +1,101 @@
+/**
+ * Design tokens — Brands design system
+ * Semantic tokens for consistent implementation.
+ */
+
+:root {
+  /* Typography */
+  --font-family-primary: "Work Sans", sans-serif;
+  --font-family-stack: "Work Sans", sans-serif;
+  --font-size-base: 16px;
+  --font-weight-base: 500;
+  --line-height-base: 24px;
+
+  --font-size-xs: 13.33px;
+  --font-size-sm: 14px;
+  --font-size-md: 14.7px;
+  --font-size-lg: 15px;
+  --font-size-xl: 15.75px;
+  --font-size-2xl: 16px;
+  --font-size-3xl: 16.8px;
+  --font-size-4xl: 18px;
+  --font-size-display: clamp(2rem, 4vw + 1rem, 3.5rem);
+  --font-size-heading: clamp(1.5rem, 2vw + 0.75rem, 2.25rem);
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Color */
+  --color-surface-base: #000000;
+  --color-surface-elevated: #0a0a0a;
+  --color-surface-muted: #141414;
+  --color-surface-strong: #ff0001;
+  --color-surface-overlay: rgba(10, 10, 10, 0.92);
+
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #0a0a0a;
+  --color-text-tertiary: #ffffff;
+  --color-text-muted: rgba(255, 255, 255, 0.72);
+  --color-text-subtle: rgba(255, 255, 255, 0.48);
+  --color-text-inverse: #e22120;
+  --color-text-on-strong: #ffffff;
+
+  --color-border-default: rgba(255, 255, 255, 0.12);
+  --color-border-strong: rgba(255, 255, 255, 0.24);
+  --color-border-accent: #ff0001;
+
+  --color-focus-ring: #ffffff;
+  --color-error: #e22120;
+  --color-success: #22c55e;
+
+  /* Spacing scale */
+  --space-1: 1px;
+  --space-2: 4px;
+  --space-3: 5.25px;
+  --space-4: 6px;
+  --space-5: 7px;
+  --space-6: 7.88px;
+  --space-7: 9px;
+  --space-8: 10px;
+
+  --space-xs: var(--space-2);
+  --space-sm: var(--space-4);
+  --space-md: calc(var(--space-8) * 2);
+  --space-lg: calc(var(--space-8) * 3);
+  --space-xl: calc(var(--space-8) * 5);
+  --space-2xl: calc(var(--space-8) * 8);
+  --space-3xl: calc(var(--space-8) * 12);
+
+  /* Radius */
+  --radius-xs: 50px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+
+  /* Shadow */
+  --shadow-1: rgba(10, 10, 10, 0) 0px 4px 5px 0px;
+  --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.4);
+  --shadow-elevated: 0 16px 48px rgba(0, 0, 0, 0.55);
+
+  /* Motion */
+  --motion-duration-instant: 100ms;
+  --motion-duration-fast: 300ms;
+  --motion-duration-normal: 450ms;
+  --motion-ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --motion-ease-emphasis: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Layout */
+  --container-max: 1280px;
+  --header-height: 72px;
+  --grid-gap: var(--space-lg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-duration-instant: 0ms;
+    --motion-duration-fast: 0ms;
+    --motion-duration-normal: 0ms;
+  }
+}

@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Discover curated footwear, apparel, and lifestyle brands. Shop premium collections from independent labels worldwide."
+    />
+    <title>Curated Brands — Premium Footwear & Apparel Directory</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <a class="logo" href="#" aria-label="Curated Brands home">
+          <span class="logo-mark" aria-hidden="true">CB</span>
+          <span>Curated Brands</span>
+        </a>
+
+        <nav class="nav-desktop" aria-label="Primary">
+          <a href="#featured" aria-current="page">Featured</a>
+          <a href="#directory">Directory</a>
+          <a href="#newsletter">Updates</a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="btn btn-primary" type="button" data-scroll="#directory">
+            Explore brands
+          </button>
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            aria-label="Open menu"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav" class="nav-mobile" aria-label="Mobile" hidden>
+        <a href="#featured">Featured</a>
+        <a href="#directory">Directory</a>
+        <a href="#newsletter">Updates</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div class="hero-content reveal">
+            <p class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              Premium brand directory
+            </p>
+            <h1 id="hero-title" class="hero-title">
+              Discover labels that define <span>modern style</span>
+            </h1>
+            <p class="hero-description">
+              Browse a handpicked collection of independent footwear, streetwear, and lifestyle brands — curated for quality, craft, and culture.
+            </p>
+            <div class="hero-actions">
+              <button class="btn btn-primary" type="button" data-scroll="#directory">
+                View all brands
+              </button>
+              <button class="btn btn-secondary" type="button" data-scroll="#featured">
+                See featured
+              </button>
+            </div>
+          </div>
+
+          <div class="hero-stats reveal" aria-label="Platform statistics">
+            <article class="stat-card">
+              <span class="stat-value">120+</span>
+              <span class="stat-label">Curated labels</span>
+            </article>
+            <article class="stat-card">
+              <span class="stat-value">48</span>
+              <span class="stat-label">New this season</span>
+            </article>
+            <article class="stat-card">
+              <span class="stat-value">18</span>
+              <span class="stat-label">Countries represented</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="controls-section" aria-labelledby="controls-title">
+        <div class="container controls-bar">
+          <h2 id="controls-title" class="visually-hidden">Search and filter brands</h2>
+
+          <div class="search-field">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" />
+              <path d="M20 20l-3-3" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+            <label class="visually-hidden" for="brand-search">Search brands</label>
+            <input
+              id="brand-search"
+              class="search-input"
+              type="search"
+              placeholder="Search by name or category…"
+              autocomplete="off"
+              spellcheck="false"
+            />
+            <p class="field-error" id="search-error" role="alert">
+              Search term must be at least 2 characters.
+            </p>
+          </div>
+
+          <div class="filter-row" role="group" aria-label="Filter by category">
+            <span class="filter-label">Category</span>
+            <button class="filter-pill" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter-pill" type="button" data-filter="footwear" aria-pressed="false">Footwear</button>
+            <button class="filter-pill" type="button" data-filter="streetwear" aria-pressed="false">Streetwear</button>
+            <button class="filter-pill" type="button" data-filter="lifestyle" aria-pressed="false">Lifestyle</button>
+            <button class="filter-pill" type="button" data-filter="accessories" aria-pressed="false">Accessories</button>
+          </div>
+
+          <div class="results-meta">
+            <p id="results-count" aria-live="polite">Showing 12 brands</p>
+            <label>
+              <span class="visually-hidden">Sort brands by</span>
+              <select class="sort-select" id="sort-select" aria-label="Sort brands">
+                <option value="name-asc">Name (A–Z)</option>
+                <option value="name-desc">Name (Z–A)</option>
+                <option value="products-desc">Most products</option>
+              </select>
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <section id="featured" class="featured-section" aria-labelledby="featured-title">
+        <div class="container">
+          <header class="section-header reveal">
+            <div>
+              <h2 id="featured-title" class="section-title">Featured labels</h2>
+              <p class="section-subtitle">
+                Standout names shaping contemporary culture — selected for design integrity and lasting appeal.
+              </p>
+            </div>
+            <button class="btn btn-ghost" type="button" data-scroll="#directory">View directory</button>
+          </header>
+
+          <div class="featured-grid">
+            <article
+              class="featured-card reveal"
+              tabindex="0"
+              role="link"
+              aria-label="Meridian Co. — Footwear and apparel"
+            >
+              <div
+                class="featured-card-bg"
+                style="background: linear-gradient(145deg, #1a0505 0%, #ff0001 55%, #000 100%)"
+                aria-hidden="true"
+              ></div>
+              <div class="featured-card-content">
+                <span class="featured-tag">Editor's pick</span>
+                <h3 class="featured-name">Meridian Co.</h3>
+                <p class="featured-desc">Minimal silhouettes with technical materials and refined urban utility.</p>
+              </div>
+            </article>
+
+            <article
+              class="featured-card reveal"
+              tabindex="0"
+              role="link"
+              aria-label="Vault Standard — Premium streetwear"
+            >
+              <div
+                class="featured-card-bg"
+                style="background: linear-gradient(145deg, #0a0a0a 0%, #2a1010 50%, #e22120 100%)"
+                aria-hidden="true"
+              ></div>
+              <div class="featured-card-content">
+                <span class="featured-tag">Trending</span>
+                <h3 class="featured-name">Vault Standard</h3>
+                <p class="featured-desc">Bold graphics and structured cuts rooted in underground street culture.</p>
+              </div>
+            </article>
+
+            <article
+              class="featured-card reveal"
+              tabindex="0"
+              role="link"
+              aria-label="Northline Studio — Lifestyle essentials"
+            >
+              <div
+                class="featured-card-bg"
+                style="background: linear-gradient(145deg, #000 0%, #141414 40%, #4a0000 100%)"
+                aria-hidden="true"
+              ></div>
+              <div class="featured-card-content">
+                <span class="featured-tag">New arrival</span>
+                <h3 class="featured-name">Northline Studio</h3>
+                <p class="featured-desc">Elevated everyday essentials with a focus on sustainable production.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="directory" class="brands-section" aria-labelledby="directory-title">
+        <div class="container">
+          <header class="section-header reveal">
+            <div>
+              <h2 id="directory-title" class="section-title">Brand directory</h2>
+              <p class="section-subtitle">
+                Every label in one place — filter by category or search to find your next favorite.
+              </p>
+            </div>
+          </header>
+
+          <div id="brand-grid" class="brand-grid" role="list"></div>
+
+          <div id="empty-state" class="empty-state" aria-live="polite">
+            <h3>No brands found</h3>
+            <p>Try adjusting your search or clearing filters to see more results.</p>
+            <button class="btn btn-secondary" type="button" id="clear-filters">Clear filters</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="newsletter" class="newsletter-section" aria-labelledby="newsletter-title">
+        <div class="container">
+          <div class="newsletter-card reveal">
+            <div>
+              <h2 id="newsletter-title" class="section-title">Stay ahead of new drops</h2>
+              <p class="section-subtitle">
+                Get weekly updates on brand launches, exclusive collections, and curated style guides.
+              </p>
+            </div>
+
+            <form class="newsletter-form" id="newsletter-form" novalidate>
+              <div class="form-row">
+                <div>
+                  <label class="visually-hidden" for="email-input">Email address</label>
+                  <input
+                    id="email-input"
+                    class="form-input"
+                    type="email"
+                    name="email"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required
+                  />
+                  <p class="field-error" id="email-error" role="alert">Enter a valid email address.</p>
+                </div>
+                <button class="btn btn-primary" type="submit" id="subscribe-btn">
+                  <span class="btn-spinner" aria-hidden="true"></span>
+                  <span class="btn-label">Subscribe</span>
+                </button>
+              </div>
+              <p class="form-success" id="form-success" role="status">
+                You're subscribed. Welcome to the list.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a class="logo" href="#" aria-label="Curated Brands home">
+              <span class="logo-mark" aria-hidden="true">CB</span>
+              <span>Curated Brands</span>
+            </a>
+            <p>
+              A premium directory for discovering footwear, apparel, and lifestyle labels — built for shoppers who value craft and culture.
+            </p>
+          </div>
+
+          <div class="footer-links">
+            <div class="footer-col">
+              <h4>Explore</h4>
+              <ul>
+                <li><a href="#featured">Featured</a></li>
+                <li><a href="#directory">All brands</a></li>
+                <li><a href="#">New arrivals</a></li>
+                <li><a href="#">Collections</a></li>
+              </ul>
+            </div>
+            <div class="footer-col">
+              <h4>Support</h4>
+              <ul>
+                <li><a href="#">Help center</a></li>
+                <li><a href="#">Shipping</a></li>
+                <li><a href="#">Returns</a></li>
+                <li><a href="#">Contact</a></li>
+              </ul>
+            </div>
+            <div class="footer-col">
+              <h4>Company</h4>
+              <ul>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Careers</a></li>
+                <li><a href="#">Privacy</a></li>
+                <li><a href="#">Terms</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 Curated Brands. All rights reserved.</p>
+          <button class="back-to-top" type="button" aria-label="Back to top">
+            Back to top
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </footer>
+
+    <style>
+      .visually-hidden {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+      }
+    </style>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
